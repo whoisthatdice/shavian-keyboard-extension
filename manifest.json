@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Shavian Keyboard",
+  "version": "1.0",
+  "description": "Type in the Shavian alphabet and copy text to your clipboard.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Open Shavian Keyboard"
+  }
+}
